@@ -1,38 +1,38 @@
 {
   "meta": {
-    "title": "Stats Game Report",
-    "subtitle": "Individual match statistics",
-    "session": "001"
+    "title": "",
+    "subtitle": "",
+    "session": ""
   },
   "player": {
-    "name": "Hudson Cicala",
-    "club": "FC Cincinnati",
-    "photo": "/player/hudson-cicala.png"
+    "name": "",
+    "club": "",
+    "photo": ""
   },
   "passesUnderPressure": {
-    "total": 81,
-    "underPressure": 51,
-    "notUnderPressure": 30,
+    "total": 0,
+    "underPressure": 0,
+    "notUnderPressure": 0,
     "videoLink": ""
   },
   "passResults": {
     "underPressure": {
-      "progressive": 10,
-      "neutral": 30,
-      "lost": 11
+      "progressive": 0,
+      "neutral": 0,
+      "lost": 0
     },
     "notUnderPressure": {
-      "progressive": 7,
-      "neutral": 20,
-      "lost": 3
+      "progressive": 0,
+      "neutral": 0,
+      "lost": 0
     },
     "videoLink": ""
   },
   "possessions": {
-    "total": 90,
-    "lostBalls": 7,
-    "wrongPasses": 10,
-    "turnovers": 17,
+    "total": 0,
+    "lostBalls": 0,
+    "wrongPasses": 0,
+    "turnovers": 0,
     "videoLink": ""
   }
 }
